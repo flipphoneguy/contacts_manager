@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contact Fix</string>
+    <string name="settings_title">Settings</string>
+
+    <string name="import_heading">Import contacts from</string>
+    <string name="btn_vcf_title">VCF / vCard file</string>
+    <string name="btn_vcf_sub">Pick a .vcf export from storage</string>
+    <string name="btn_db_title">Android DB backup</string>
+    <string name="btn_db_sub">Pick a contacts2.db file</string>
+    <string name="btn_device_title">Device contacts</string>
+    <string name="btn_device_sub">Read contacts directly from this phone</string>
+
+    <string name="btn_export">Export VCF</string>
+    <string name="btn_to_device">Add to Device</string>
+    <string name="btn_new_import">Clear All</string>
+
+    <string name="settings_dedup_heading">Duplicate detection</string>
+    <string name="settings_dedup_desc">Controls how aggressively contacts are considered duplicates. Applied on each import; re-import to apply a changed setting to existing data.</string>
+    <string name="settings_cc_heading">Default country code</string>
+    <string name="settings_cc_desc">Applied to local numbers that have no + prefix. Only numbers matching the country\'s local-number pattern are modified.</string>
+    <string name="btn_back">← Back</string>
+</resources>
